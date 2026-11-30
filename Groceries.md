@@ -14,55 +14,33 @@ date-modified: 2026-11-18
 ## Sundries
 
 - [ ] Coke
-- [ ] 7-up
-- [ ] Kiwi fruit
-- [ ] 2 x posh peelers
-- [ ] Blueberries
+- [ ] Butter
+- [ ] Posh peelers
 
 ## Breakfasts
 
-- [ ] Croissants
-- [ ] Chocolate spread
+- [ ] Cherry tomatoes
+- [ ] Blueberries
+- [ ] Green pepper
+- [ ] Cream cheese
+- [ ] Chicken pieces
+- [ ] Ham
+- [ ] Salmon
+- [ ] Wraps
+- [ ] Bagels
 
 ## Lunches
 
-- [ ] Tuna
-- [ ] Cheddar
-- [ ] Wraps
+## Dinner 1 (Baked camembert)
 
-## Dinner 1 (Macaroni pies, gammon & beans)
+- [ ] Camembert
+- [ ] Baguette
+- [ ] Rosemary or thyme
 
-## Dinner 2 (Prawn, pea & chilli pasta)
+## Dinner 2 (Half rice, half chips, curry sauce)
 
-- [ ] Tagliatelle
-- [ ] Prawns
-- [ ] Garlic
-- [ ] Fresh chillies
-- [ ] Lemon
-- [ ] Rocket
-- [ ] Basil
+- [ ] Chips
 
-## Dinner 3 (Smashed courgette dip)
+## Dinner 3 (Tagliatelle carbonara)
 
-- [ ] 2 large courgettes
-- [ ] Lemon
-- [ ] Feta
-- [ ] Fresh dill
-- [ ] Fresh basil
-- [ ] Fresh oregano (if possible)
-- [ ] Pita bread
-- [ ] Tomatoes
-
-## Dinner 4 (Cold sesame noodles)
-
-- [ ] 340g noodles
-- [ ] Garlic
-- [ ] Ginger
-- [ ] Cucumber
-- [ ] 1 or 2 carrots
-- [ ] Cyboes
-- [ ] Tahini
-- [ ] Peanut butter
-- [ ] Chilli paste
-
-
+## Dinner 4 ()
