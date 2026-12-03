@@ -15,32 +15,34 @@ date-modified: 2026-11-18
 
 - [ ] Coke
 - [ ] Butter
-- [ ] Posh peelers
 
 ## Breakfasts
 
-- [ ] Cherry tomatoes
-- [ ] Blueberries
-- [ ] Green pepper
-- [ ] Cream cheese
-- [ ] Chicken pieces
-- [ ] Ham
-- [ ] Salmon
-- [ ] Wraps
+- [ ] 2 x 1901
+- [ ] Milk
+- [ ] Bacon
 - [ ] Bagels
+- [ ] Cheddar
+- [ ] Cream cheese
+- [ ] Tomatoes
 
 ## Lunches
 
-## Dinner 1 (Baked camembert)
+## Dinner 1 (Burger wraps)
 
-- [ ] Camembert
-- [ ] Baguette
-- [ ] Rosemary or thyme
+- [ ] Lettuce
+- [ ] Sweet peppers
+- [ ] EVOO
+- [ ] Mince
+- [ ] Red onion
+- [ ] Cheese slices
 
-## Dinner 2 (Half rice, half chips, curry sauce)
+## Dinner 2 (Gnocchi, rocket & cherry tomatoes)
 
-- [ ] Chips
+- [ ] Gnocchi
+- [ ] Rocket
+- [ ] Cherry tomatoes
 
-## Dinner 3 (Tagliatelle carbonara)
+## Dinner 3 ()
 
 ## Dinner 4 ()
