@@ -13,36 +13,46 @@ date-modified: 2026-11-18
 
 ## Sundries
 
-- [ ] Coke
-- [ ] Butter
+- [ ] BBQ chips
+- [ ] Blueberries
+- [ ] Posh peelers (or coxes)
+- [ ] Pringles
 
 ## Breakfasts
 
-- [ ] 2 x 1901
-- [ ] Milk
-- [ ] Bacon
-- [ ] Bagels
-- [ ] Cheddar
-- [ ] Cream cheese
-- [ ] Tomatoes
+- [ ] Yoghurts
 
 ## Lunches
 
-## Dinner 1 (Burger wraps)
-
 - [ ] Lettuce
 - [ ] Sweet peppers
-- [ ] EVOO
-- [ ] Mince
-- [ ] Red onion
-- [ ] Cheese slices
-
-## Dinner 2 (Gnocchi, rocket & cherry tomatoes)
-
-- [ ] Gnocchi
-- [ ] Rocket
 - [ ] Cherry tomatoes
+- [ ] Cucumbers
+- [ ] Red onion
+- [ ] Feta cubes
 
-## Dinner 3 ()
+## Dinner 1 (Sausage, egg and chips)
 
-## Dinner 4 ()
+- [ ] Pork sausages
+- [ ] Eggs
+
+## Dinner 2 (BLTs)
+
+- [ ] Bacon
+- [ ] More lettuce
+- [ ] Tomatoes
+- [ ] Bread
+
+## Dinner 3 (Scotch pie, haggis & beans)
+
+- [ ] Scotch pies
+- [ ] Small beans
+- [ ] Sliced haggis
+
+## Dinner 4 (Beef & bell peppers)
+
+- [ ] Fillet steak x 2
+- [ ] Green pepper x 2
+- [ ] Oyster sauce
+- [ ] Soy sauce
+- [ ] Rice

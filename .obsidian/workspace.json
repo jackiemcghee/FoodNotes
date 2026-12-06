@@ -22,20 +22,6 @@
             }
           },
           {
-            "id": "fcbd082e84b012f0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CougetteDidAndPita.md",
-                "mode": "source",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "CougetteDidAndPita"
-            }
-          },
-          {
             "id": "1021554887020cc9",
             "type": "leaf",
             "state": {
@@ -50,21 +36,21 @@
             }
           },
           {
-            "id": "2056ef45256b0386",
+            "id": "f54604f3232bd0c5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Vinaigrette.md",
+                "file": "EmergencySupplies.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Vinaigrette"
+              "title": "EmergencySupplies"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -234,8 +220,9 @@
   },
   "active": "1021554887020cc9",
   "lastOpenFiles": [
-    "Vinaigrette.md",
+    "EmergencySupplies.md",
     "Groceries.md",
+    "Vinaigrette.md",
     "CougetteDidAndPita.md",
     "PrawnPeaChilliPasta.md",
     "ColdSesameNoodles.md",
