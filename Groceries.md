@@ -23,12 +23,15 @@ date-modified: 2026-11-18
 - [ ] Lorne sausage 
 - [ ] McGhee's rolls
 - [ ] Eggs (12)
+- [ ] Other butter
 - [ ] Tattie scones
 - [ ] 2 x 1901
 
 ## Lunches
 
-- [ ] Soup
+- [ ] Small baguette
+- [ ] Brie
+- [ ] Butter
 
 ## Dinner 1 (Gnocchi, rocket & tomatoes)
 
