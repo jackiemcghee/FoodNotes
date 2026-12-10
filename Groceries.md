@@ -13,46 +13,31 @@ date-modified: 2026-11-18
 
 ## Sundries
 
-- [ ] BBQ chips
-- [ ] Blueberries
-- [ ] Posh peelers (or coxes)
-- [ ] Pringles
+- [ ] Apple pies
+- [ ] Snowballs
 
 ## Breakfasts
 
-- [ ] Yoghurts
+- [ ] Ham
+- [ ] Cheese
+- [ ] Lorne sausage 
+- [ ] McGhee's rolls
+- [ ] Eggs (12)
+- [ ] Tattie scones
+- [ ] 2 x 1901
 
 ## Lunches
 
-- [ ] Lettuce
-- [ ] Sweet peppers
-- [ ] Cherry tomatoes
-- [ ] Cucumbers
-- [ ] Red onion
-- [ ] Feta cubes
+- [ ] Soup
 
-## Dinner 1 (Sausage, egg and chips)
+## Dinner 1 (Gnocchi, rocket & tomatoes)
 
-- [ ] Pork sausages
-- [ ] Eggs
-
-## Dinner 2 (BLTs)
-
-- [ ] Bacon
-- [ ] More lettuce
+- [ ] Gnocchi
+- [ ] Rocket
 - [ ] Tomatoes
-- [ ] Bread
 
-## Dinner 3 (Scotch pie, haggis & beans)
+## Dinner 2 ()
 
-- [ ] Scotch pies
-- [ ] Small beans
-- [ ] Sliced haggis
+## Dinner 3 ()
 
-## Dinner 4 (Beef & bell peppers)
-
-- [ ] Fillet steak x 2
-- [ ] Green pepper x 2
-- [ ] Oyster sauce
-- [ ] Soy sauce
-- [ ] Rice
+## Dinner 4 ()
