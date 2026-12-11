@@ -15,6 +15,8 @@ date-modified: 2026-11-18
 
 - [ ] Apple pies
 - [ ] Snowballs
+- [ ] Crunchy Wotsits
+- [ ] Hot Pringles
 
 ## Breakfasts
 
