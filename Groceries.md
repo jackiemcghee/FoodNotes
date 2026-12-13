@@ -13,36 +13,33 @@ date-modified: 2026-11-18
 
 ## Sundries
 
-- [ ] Apple pies
-- [ ] Snowballs
-- [ ] Crunchy Wotsits
-- [ ] Hot Pringles
+- [ ] BBQ chips
+- [ ] Posh peelers/cox apples
 
 ## Breakfasts
 
-- [ ] Ham
-- [ ] Cheese
-- [ ] Lorne sausage 
-- [ ] McGhee's rolls
-- [ ] Eggs (12)
-- [ ] Other butter
-- [ ] Tattie scones
-- [ ] 2 x 1901
+- [ ] Croissants
 
 ## Lunches
 
-- [ ] Small baguette
-- [ ] Brie
-- [ ] Butter
+- [ ] Bread
+- [ ] Ham
 
 ## Dinner 1 (Gnocchi, rocket & tomatoes)
 
-- [ ] Gnocchi
-- [ ] Rocket
-- [ ] Tomatoes
+## Dinner 2 (Linguine and meatballs)
 
-## Dinner 2 ()
+- [ ] Mutti sauce
+- [ ] Linguine
+- [ ] Meatballs
 
-## Dinner 3 ()
+## Dinner 3 (Quesadillas)
 
-## Dinner 4 ()
+- [ ] Chicken pieces
+- [ ] Cheddar
+- [ ] Cherry tomatoes
+
+## Dinner 4 (Macaroni pie, chips and beans)
+
+- [ ] Macaroni pies
+- [ ] Small beans

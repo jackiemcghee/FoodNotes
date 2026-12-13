@@ -36,6 +36,20 @@
             }
           },
           {
+            "id": "e9249350e08a7f9e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Waffles.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Waffles"
+            }
+          },
+          {
             "id": "f54604f3232bd0c5",
             "type": "leaf",
             "state": {
@@ -220,8 +234,10 @@
   },
   "active": "1021554887020cc9",
   "lastOpenFiles": [
-    "EmergencySupplies.md",
+    "Waffles.md",
     "Groceries.md",
+    "Untitled.md",
+    "EmergencySupplies.md",
     "Vinaigrette.md",
     "CougetteDidAndPita.md",
     "PrawnPeaChilliPasta.md",
