@@ -11,35 +11,33 @@ date-modified: 2026-11-18
 
 ## Dog
 
+- [ ] Dog biscuits
+
 ## Sundries
 
-- [ ] BBQ chips
-- [ ] Posh peelers/cox apples
+- [ ] Coke zero
+- [ ] Chocolate muffins
+- [ ] Blueberry muffins
 
 ## Breakfasts
 
-- [ ] Croissants
+- [ ] Sausages
+- [ ] Tomatoes
+- [ ] Butter
+- [ ] Butter
+- [ ] 2 x 1901
 
 ## Lunches
 
-- [ ] Bread
-- [ ] Ham
+- [ ] Red onion
+- [ ] Green pepper
 
-## Dinner 1 (Gnocchi, rocket & tomatoes)
+## Dinner 1 (Filthy macaroni & cheese)
 
-## Dinner 2 (Linguine and meatballs)
+- [ ] Spam
+- [ ] Milk
+- [ ] Cheese
 
-- [ ] Mutti sauce
-- [ ] Linguine
-- [ ] Meatballs
-
-## Dinner 3 (Quesadillas)
-
-- [ ] Chicken pieces
-- [ ] Cheddar
-- [ ] Cherry tomatoes
-
-## Dinner 4 (Macaroni pie, chips and beans)
-
-- [ ] Macaroni pies
-- [ ] Small beans
+## Dinner 2 (Linguine & meatballs)
+## Dinner 3 ()
+## Dinner 4 ()
