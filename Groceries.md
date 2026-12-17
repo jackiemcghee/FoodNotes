@@ -16,7 +16,7 @@ date-modified: 2026-11-18
 ## Sundries
 
 - [ ] Coke zero
-- [ ] Chocolate muffins
+- [ ] Snowballs
 - [ ] Blueberry muffins
 
 ## Breakfasts
@@ -39,5 +39,8 @@ date-modified: 2026-11-18
 - [ ] Cheese
 
 ## Dinner 2 (Linguine & meatballs)
+
+- [ ] Gran padano or parmesan
+
 ## Dinner 3 ()
 ## Dinner 4 ()
