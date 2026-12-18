@@ -15,7 +15,6 @@ date-modified: 2026-11-18
 
 ## Sundries
 
-- [ ] Coke zero
 - [ ] Snowballs
 - [ ] Blueberry muffins
 
@@ -29,8 +28,7 @@ date-modified: 2026-11-18
 
 ## Lunches
 
-- [ ] Red onion
-- [ ] Green pepper
+- [ ] Tuna
 
 ## Dinner 1 (Filthy macaroni & cheese)
 
@@ -42,5 +40,9 @@ date-modified: 2026-11-18
 
 - [ ] Gran padano or parmesan
 
-## Dinner 3 ()
+## Dinner 3 (Quesadillas)
+
+- [ ] Red onion
+- [ ] Green pepper
+
 ## Dinner 4 ()
